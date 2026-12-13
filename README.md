@@ -1,4 +1,4 @@
-[![Miguel Quevedo](./assets/profile-banner.svg?v=2)](https://m4qsz.github.io/en/)
+[![Miguel Quevedo](./assets/profile-twilight.svg)](https://m4qsz.github.io/en/)
 
 I'm Miguel Quevedo. I build native tools for developers and teams. My work spans Rust systems, AI agent infrastructure and formal verification. I also use Flutter for mobile apps and TypeScript for the web.
 
