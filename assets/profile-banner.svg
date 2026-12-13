@@ -1,67 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" fill="none">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="280" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0d1011" />
-      <stop offset="60%" stop-color="#131917" />
-      <stop offset="100%" stop-color="#171d1b" />
-    </linearGradient>
-    <linearGradient id="copper" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#f2bb88" />
-      <stop offset="100%" stop-color="#c87b4b" />
-    </linearGradient>
-    <radialGradient id="glowL" cx="0.2" cy="0.25" r="0.55">
-      <stop offset="0%" stop-color="#e4a56c" stop-opacity="0.16" />
-      <stop offset="100%" stop-color="#e4a56c" stop-opacity="0" />
-    </radialGradient>
-    <radialGradient id="glowR" cx="0.88" cy="0.7" r="0.5">
-      <stop offset="0%" stop-color="#83c6a0" stop-opacity="0.12" />
-      <stop offset="100%" stop-color="#83c6a0" stop-opacity="0" />
-    </radialGradient>
-  </defs>
-
-  <rect width="1200" height="280" rx="22" fill="url(#bg)" />
-  <rect width="1200" height="280" rx="22" fill="url(#glowL)" />
-  <rect width="1200" height="280" rx="22" fill="url(#glowR)" />
-  <rect x="1" y="1" width="1198" height="278" rx="21" stroke="#2c3631" stroke-width="2" />
-
-  <path d="M0 70H1200M0 140H1200M0 210H1200M300 0V280M600 0V280M900 0V280" stroke="#ffffff" stroke-opacity="0.03" stroke-width="1" />
-
-  <!-- Brand prism tile matching portfolio crest -->
-  <g transform="translate(52, 52)">
-    <rect x="0" y="0" width="58" height="58" rx="16" fill="#18201d" stroke="#c87b4b" stroke-opacity="0.5" stroke-width="1.5" />
-    <path d="M16 42V18L29 31L25.5 34.5L21 29.8V42H16Z" fill="#f3f0e7" />
-    <path d="M23.5 36.5L36.5 23.5V42H42V18L20 40L23.5 36.5Z" fill="url(#copper)" />
-    <path d="M29 12.5L32.8 16.3L29 20.1L25.2 16.3L29 12.5Z" fill="#83c6a0" />
-  </g>
-
-  <!-- Availability pill -->
-  <g transform="translate(128, 64)">
-    <rect x="0" y="0" width="336" height="32" rx="16" fill="#1b2621" stroke="#395244" stroke-width="1" />
-    <circle cx="18" cy="16" r="4.5" fill="#83c6a0" />
-    <text x="32" y="20" fill="#a8d5bb" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.2">OPEN TO WORK · REMOTE / RELOCATION</text>
-  </g>
-
-  <!-- Headline -->
-  <text x="52" y="156" fill="#f3f0e7" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="-1">Miguel Antonio Quevedo</text>
-  <text x="52" y="196" fill="#e4a56c" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600">Multiplatform Systems, Rust FFI &amp; Game Engines</text>
-  <text x="52" y="232" fill="#9ba69c" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15">Flutter · Rust C-ABI · LAN CRDTs · Unity C# · Next.js · UBA ’27</text>
-
-  <!-- Right architecture diagram card -->
-  <g transform="translate(780, 42)">
-    <rect x="0" y="0" width="368" height="196" rx="16" fill="#101514" stroke="#34423b" stroke-width="1.2" />
-    <text x="20" y="28" fill="#8fa093" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.3">SYSTEM LAYERS</text>
-    <circle cx="342" cy="24" r="4" fill="#83c6a0" />
-
-    <rect x="20" y="44" width="328" height="36" rx="8" fill="#18201e" stroke="#45564d" stroke-width="1" />
-    <text x="34" y="66" fill="#f3f0e7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">UI Surface</text>
-    <text x="142" y="66" fill="#9fb0a3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">Flutter · Unity · Next.js</text>
-
-    <rect x="20" y="92" width="328" height="36" rx="8" fill="#231c17" stroke="#c87b4b" stroke-opacity="0.7" stroke-width="1" />
-    <text x="34" y="114" fill="#f2bb88" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">Native Core</text>
-    <text x="142" y="114" fill="#dfcab5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">Rust FFI · HLC · AEAD</text>
-
-    <rect x="20" y="140" width="328" height="36" rx="8" fill="#16211c" stroke="#537c65" stroke-width="1" />
-    <text x="34" y="162" fill="#83c6a0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">Local + Sync</text>
-    <text x="142" y="162" fill="#a8c9b5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">Isar · SQLite · Postgres</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="title desc">
+<title id="title">Miguel Quevedo · Software Engineer</title>
+<desc id="desc">Rust, distributed systems and AI infrastructure. Sunset over a mountain lake.</desc>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#0b0c26"/><stop offset=".35" stop-color="#3c327b"/><stop offset=".64" stop-color="#eb8296"/><stop offset=".67" stop-color="#4c488e"/><stop offset="1" stop-color="#0a0b1f"/></linearGradient>
+ <linearGradient id="shade"><stop stop-color="#080914"/><stop offset=".33" stop-color="#090a17"/><stop offset=".62" stop-color="#0a0b20" stop-opacity=".55"/><stop offset=".78" stop-color="#0a0b20" stop-opacity="0"/></linearGradient>
+ <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffd8a8"/><stop offset="1" stop-color="#ff7484"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#ff9073" stop-opacity=".92"/><stop offset="1" stop-color="#f06084" stop-opacity="0"/></radialGradient>
+ <linearGradient id="role"><stop stop-color="#b7afff"/><stop offset=".5" stop-color="#e5b9fa"/><stop offset="1" stop-color="#ffb490"/></linearGradient>
+ <clipPath id="edge"><rect width="1200" height="320" rx="24"/></clipPath>
+</defs>
+<g clip-path="url(#edge)">
+ <rect width="1200" height="320" fill="url(#sky)"/>
+ <g fill="white"><circle cx="540" cy="0" r="0.5" opacity="0.23"/><circle cx="679" cy="20" r="0.85" opacity="0.38"/><circle cx="818" cy="66" r="1.2" opacity="0.53"/><circle cx="957" cy="138" r="0.5" opacity="0.6799999999999999"/><circle cx="1096" cy="89" r="0.85" opacity="0.83"/><circle cx="570" cy="66" r="1.2" opacity="0.23"/><circle cx="709" cy="69" r="0.5" opacity="0.38"/><circle cx="848" cy="98" r="0.85" opacity="0.53"/><circle cx="987" cy="6" r="1.2" opacity="0.6799999999999999"/><circle cx="1126" cy="87" r="0.5" opacity="0.83"/><circle cx="600" cy="47" r="0.85" opacity="0.23"/><circle cx="739" cy="33" r="1.2" opacity="0.38"/><circle cx="878" cy="45" r="0.5" opacity="0.53"/><circle cx="1017" cy="83" r="0.85" opacity="0.6799999999999999"/><circle cx="1156" cy="0" r="1.2" opacity="0.83"/><circle cx="630" cy="90" r="0.5" opacity="0.23"/><circle cx="769" cy="59" r="0.85" opacity="0.38"/><circle cx="908" cy="54" r="1.2" opacity="0.53"/><circle cx="1047" cy="75" r="0.5" opacity="0.6799999999999999"/><circle cx="1186" cy="122" r="0.85" opacity="0.83"/><circle cx="660" cy="48" r="1.2" opacity="0.23"/><circle cx="799" cy="0" r="0.5" opacity="0.38"/><circle cx="938" cy="125" r="0.85" opacity="0.53"/><circle cx="1077" cy="129" r="1.2" opacity="0.6799999999999999"/><circle cx="551" cy="12" r="0.5" opacity="0.83"/><circle cx="690" cy="68" r="0.85" opacity="0.23"/><circle cx="829" cy="3" r="1.2" opacity="0.38"/><circle cx="968" cy="111" r="0.5" opacity="0.53"/><circle cx="1107" cy="98" r="0.85" opacity="0.6799999999999999"/><circle cx="581" cy="111" r="1.2" opacity="0.83"/><circle cx="720" cy="3" r="0.5" opacity="0.23"/><circle cx="859" cy="68" r="0.85" opacity="0.38"/><circle cx="998" cy="12" r="1.2" opacity="0.53"/><circle cx="1137" cy="129" r="0.5" opacity="0.6799999999999999"/><circle cx="611" cy="125" r="0.85" opacity="0.83"/><circle cx="750" cy="0" r="1.2" opacity="0.23"/><circle cx="889" cy="48" r="0.5" opacity="0.38"/><circle cx="1028" cy="122" r="0.85" opacity="0.53"/><circle cx="1167" cy="75" r="1.2" opacity="0.6799999999999999"/><circle cx="641" cy="54" r="0.5" opacity="0.83"/><circle cx="780" cy="59" r="0.85" opacity="0.23"/><circle cx="919" cy="90" r="1.2" opacity="0.38"/><circle cx="1058" cy="0" r="0.5" opacity="0.53"/><circle cx="1197" cy="83" r="0.85" opacity="0.6799999999999999"/><circle cx="671" cy="45" r="1.2" opacity="0.83"/><circle cx="810" cy="33" r="0.5" opacity="0.23"/><circle cx="949" cy="47" r="0.85" opacity="0.38"/><circle cx="1088" cy="87" r="1.2" opacity="0.53"/><circle cx="562" cy="6" r="0.5" opacity="0.6799999999999999"/><circle cx="701" cy="98" r="0.85" opacity="0.83"/><circle cx="840" cy="69" r="1.2" opacity="0.23"/><circle cx="979" cy="66" r="0.5" opacity="0.38"/><circle cx="1118" cy="89" r="0.85" opacity="0.53"/><circle cx="592" cy="138" r="1.2" opacity="0.6799999999999999"/><circle cx="731" cy="66" r="0.5" opacity="0.83"/><circle cx="870" cy="20" r="0.85" opacity="0.23"/><circle cx="1009" cy="0" r="1.2" opacity="0.38"/><circle cx="1148" cy="6" r="0.5" opacity="0.53"/><circle cx="622" cy="38" r="0.85" opacity="0.6799999999999999"/><circle cx="761" cy="96" r="1.2" opacity="0.83"/><circle cx="900" cy="33" r="0.5" opacity="0.23"/><circle cx="1039" cy="143" r="0.85" opacity="0.38"/><circle cx="1178" cy="132" r="1.2" opacity="0.53"/><circle cx="652" cy="0" r="0.5" opacity="0.6799999999999999"/><circle cx="791" cy="41" r="0.85" opacity="0.83"/></g>
+ <circle cx="937" cy="154" r="205" fill="url(#glow)"/>
+ <circle cx="937" cy="154" r="80" fill="url(#sun)"/>
+ <path fill="#8a5593" d="M585 182 716 110 778 164 819 137 839 148 861 141 921 178 961 156 984 167 1020 133 1050 140 1106 100 1200 163V218H585Z"/>
+ <path fill="#4b3d86" d="m545 145 97-31 80 33 35-7 21 15 38-1 35 23 49 12 47-9 18 5 33-15 31-5 53-38 31 17 33-12 54-12v97H545Z"/>
+ <path fill="#27245d" d="M443 154 672 125 704 159 738 149 759 161 828 180 893 199 940 205 1004 178 1028 181 1072 154 1117 146 1162 112 1200 126V217H443Z"/>
+ <path fill="#151636" d="M373 165 594 93 642 105 690 163 782 175 850 202 918 216H373ZM960 216 1034 195 1059 179 1100 169 1137 155 1200 146V217Z"/>
+ <ellipse cx="937" cy="226" rx="150" ry="90" fill="url(#glow)" opacity=".6"/>
+ <g fill="none" stroke="#ffbf92" stroke-width="1.6"><path d="M934 221h12" opacity="0.67"/><path d="M870 224h29" opacity="0.65"/><path d="M873 227h46" opacity="0.63"/><path d="M876 230h63" opacity="0.61"/><path d="M879 233h80" opacity="0.59"/><path d="M882 236h17" opacity="0.58"/><path d="M885 239h34" opacity="0.56"/><path d="M888 242h51" opacity="0.54"/><path d="M891 245h68" opacity="0.52"/><path d="M894 248h85" opacity="0.50"/><path d="M897 251h22" opacity="0.48"/><path d="M900 254h39" opacity="0.46"/><path d="M903 257h56" opacity="0.44"/><path d="M906 260h73" opacity="0.42"/><path d="M909 263h90" opacity="0.40"/><path d="M912 266h27" opacity="0.39"/><path d="M915 269h44" opacity="0.37"/><path d="M918 272h61" opacity="0.35"/><path d="M921 275h78" opacity="0.33"/><path d="M924 278h15" opacity="0.31"/><path d="M927 281h32" opacity="0.29"/><path d="M930 284h49" opacity="0.27"/><path d="M933 287h66" opacity="0.25"/><path d="M869 290h83" opacity="0.23"/><path d="M872 293h20" opacity="0.21"/><path d="M875 296h37" opacity="0.20"/><path d="M878 299h54" opacity="0.18"/></g>
+ <path fill="#0c0e29" d="M1199 189 1148 215 1086 225 1155 235 1041 248 1150 260 1056 286 960 318 1210 331ZM457 143 593 143 677 181 820 219 720 224 794 242 689 249 878 321H457Z"/>
+ <rect width="1200" height="320" fill="url(#shade)"/>
+ <g font-family="Arial, Helvetica, sans-serif" font-weight="700">
+  <path d="M63 79 73 51h6l4 15 13-15h7L93 79h-7l5-14-11 12-4-13-6 15zm43-28h7l-10 28h-7z" fill="url(#role)"/>
+  <text x="124" y="74" font-size="24" fill="#f8f7ff" letter-spacing="1">M4QSZ</text>
+  <text x="61" y="158" font-size="69" letter-spacing="-3" fill="#fafaff">Miguel Quevedo<tspan fill="#c4abff">.</tspan></text>
+  <text x="64" y="209" font-size="36" letter-spacing="-1" fill="url(#role)">Software Engineer</text>
+  <text x="65" y="264" font-size="21" font-weight="400" fill="#dbdbea">Rust  ·  Distributed systems  ·  AI infrastructure</text>
+ </g>
+</g>
 </svg>
